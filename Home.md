@@ -10,7 +10,7 @@
 * \*.053 files are converted from \*.plg by [vs_plg_to_bin.pl](../blob/master/plugins/vs_plg_to_bin.pl)
 * en[AA]k[B]q5.053 files are profiles used by audio recording function
   * AA: Sampling rate
-  * B: Number of channels, 1 or 2
+  * B: Number of channels, 1 (mono) or 2 (stereo)
 
 ## Run Example "OggPlayer"
 * The example is tested on [Arduino_MP3_shield_board_with_TF_card board](http://www.geeetech.com/wiki/index.php/Arduino_MP3_shield_board_with_TF_card)
