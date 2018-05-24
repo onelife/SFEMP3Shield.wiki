@@ -15,9 +15,9 @@
 ## Run Example "OggPlayer"
 The example is tested on [Arduino_MP3_shield_board_with_TF_card board](http://www.geeetech.com/wiki/index.php/Arduino_MP3_shield_board_with_TF_card).
 
-![Image of Arduino_MP3_shield_board_with_TF_card](../blob/master/docs/Arduino_MP3_shield_board_with_TF_card/shield.jpg)
+![Image of Arduino_MP3_shield_board_with_TF_card](../blob/master/docs/Arduino_MP3_shield_board_with_TF_card/shield.jpg?raw=true)
 
-![Image of Arduino_MP3_shield_board_with_TF_card pinout](../blob/master/docs/Arduino_MP3_shield_board_with_TF_card/pinout.jpg)
+![Image of Arduino_MP3_shield_board_with_TF_card pinout](../blob/master/docs/Arduino_MP3_shield_board_with_TF_card/pinout.jpg?raw=true)
 * Install "SdFat" library
 * Copy SFEMP3Shield library to Arduino libraries directory
 * (Option) Copy plugin "[patches.053](../tree/master/plugins)" to SD card root directory, which is required by "vs_init" function
