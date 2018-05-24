@@ -13,11 +13,16 @@
   * B: Number of channels, 1 (mono) or 2 (stereo)
 
 ## Run Example "OggPlayer"
-* The example is tested on [Arduino_MP3_shield_board_with_TF_card board](http://www.geeetech.com/wiki/index.php/Arduino_MP3_shield_board_with_TF_card)
+The example is tested on [Arduino_MP3_shield_board_with_TF_card board](http://www.geeetech.com/wiki/index.php/Arduino_MP3_shield_board_with_TF_card).
+
+![Image of Arduino_MP3_shield_board_with_TF_card](../blob/master/docs/Arduino_MP3_shield_board_with_TF_card/shield.jpg)
+
+![Image of Arduino_MP3_shield_board_with_TF_card pinout](../blob/master/docs/Arduino_MP3_shield_board_with_TF_card/pinout.jpg)
 * Install "SdFat" library
 * Copy SFEMP3Shield library to Arduino libraries directory
 * (Option) Copy plugin "[patches.053](../tree/master/plugins)" to SD card root directory, which is required by "vs_init" function
-* Copy "[en[AA]k[B]q5.053](../tree/master/plugins)" to SD card root directory 
+* Copy "[en[AA]k[B]q5.053](../tree/master/plugins)" to SD card root directory when `#define PROFILE_LOADER PLG_LOADER`
+* Copy "[en[AA]k[B]q5.img](../tree/master/plugins)" to SD card root directory when `#define PROFILE_LOADER IMG_LOADER`
 * Compile and run the example
 * Open "Serial Monitor" with "No line ending" and "115200 baud"
   * Send 'c' to start recording sound
